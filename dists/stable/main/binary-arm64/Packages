@@ -6,11 +6,11 @@ Section: net
 Maintainer: hoaxisr <https://github.com/hoaxisr>
 Depends: libatomic1, libyaml-0-2, libpcre2-8-0, libmnl0, libcjson1, libcurl4 | libcurl4t64, zlib1g, libcrypt1, ca-certificates
 Filename: pool/main/firc_0.9.0-linux-1_arm64.deb
-Size: 2052854
-MD5sum: 2948f6de573afc57160d88d5ca73fff0
-SHA1: a588fc61dcb0a6683c1a4c853801348287ca55a3
-SHA256: 42559a7c93f4f4b418abe6504d3c8d9a973000ffb576267f9517a7bca18ec0a2
-SHA512: d3495a699cb52608ce6b4e2c53f4d1c377a276dcb378210649866fe543e55f1fba3bbfc6be6f1c1a300bd5b264f4801bc84a05d0f8a3c2fe1239ccab080baf74
+Size: 2052370
+MD5sum: 34e483e40b1bb748991cbaeb05f4eb09
+SHA1: ee57932c683c6f1b5f6afdfcf34711c4dafe66b6
+SHA256: c67c7b0927b9b9361d24261f1166f5ad024aa0d3d7de52b2caf9c2017b19e78f
+SHA512: 771f7c755cb9635d7e052c737b1c9a2548bff499e96c557fdf131a8594e4beb49b6528fef86f9d92d3594a1469cb40df9da205c31d7b52e983d31735c8d99f91
 Homepage: https://github.com/hoaxisr/firc
 Description: DNS-based routing application
  firc routes traffic by domain name: matched domains are answered their own address
