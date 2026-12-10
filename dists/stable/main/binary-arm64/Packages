@@ -1,22 +1,3 @@
-Package: firc
-Architecture: arm64
-Version: 1.0.0-1
-Priority: optional
-Section: net
-Maintainer: hoaxisr <https://github.com/hoaxisr>
-Depends: libatomic1, libyaml-0-2, libpcre2-8-0, libmnl0, libcjson1, libcurl4 | libcurl4t64, zlib1g, libcrypt1, ca-certificates
-Filename: pool/main/firc_1.0.0-1_arm64.deb
-Size: 2052134
-MD5sum: 1ce98f451bcd05f44137ad80b4e7ea82
-SHA1: 577346759c97ac53a2f5bfb42f868aa6c00bab4f
-SHA256: dd74891f7e0cfd3b54f091e83555850c32a46955e88f3245497df206675ee376
-SHA512: f81ec61744494a406b3c169d9742fc7eef14779671454a547310dec03a5f07a65e34845818bf8ece52eea518e5a72634b2f5aab21848d9bdbd80c6898445f76a
-Homepage: https://github.com/hoaxisr/firc
-Description: DNS-based routing application
- firc routes traffic by domain name: matched domains are answered their own address
- from a private pool and led into the interface their group names.
-License: GPL-3.0-or-later
-
 Package: rugate2
 Architecture: arm64
 Version: 2.5.7

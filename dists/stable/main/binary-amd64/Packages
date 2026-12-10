@@ -1,22 +1,3 @@
-Package: firc
-Architecture: amd64
-Version: 1.0.0-1
-Priority: optional
-Section: net
-Maintainer: hoaxisr <https://github.com/hoaxisr>
-Depends: libatomic1, libyaml-0-2, libpcre2-8-0, libmnl0, libcjson1, libcurl4 | libcurl4t64, zlib1g, libcrypt1, ca-certificates
-Filename: pool/main/firc_1.0.0-1_amd64.deb
-Size: 2046328
-MD5sum: e207b724aaaa46a8bb70a0a9fc0dce11
-SHA1: 1d9230cb5023f3c2f518cea767a0d074cba2cc87
-SHA256: dd65eecd79564e5349d9c69d6cbb1a98f7503c4a6dfa2ef981f5e1c0d50e867e
-SHA512: ca7725a196cf4c7370073c0c3f18ae1815e0ecee9f2bceaccffbb5efaba3bc63c53d596ba9b92138e1a9c22fef53b2451dbe8610041b9a1c7184da412658c7f0
-Homepage: https://github.com/hoaxisr/firc
-Description: DNS-based routing application
- firc routes traffic by domain name: matched domains are answered their own address
- from a private pool and led into the interface their group names.
-License: GPL-3.0-or-later
-
 Package: ncmanager
 Architecture: amd64
 Version: 1.20.2
