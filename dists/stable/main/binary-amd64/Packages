@@ -19,21 +19,6 @@ License: GPL-3.0-or-later
 
 Package: ncmanager
 Architecture: amd64
-Version: 1.20.2
-Priority: optional
-Section: net
-Maintainer: Unknown <unknown@example.com>
-Depends: wireguard, wireguard-tools, iptables
-Filename: pool/main/ncmanager_1.20.2_amd64.deb
-Size: 3089224
-MD5sum: 5cdfce247d661af052f5c477b3335ecd
-SHA1: 7982b9dff5639e12000d27c156d4ecbc3e91b405
-SHA256: 5122ab16fdf590ff9ca7d91d8668d3f2b8f26308811c2bc5c5d86ac19d72cb1a
-SHA512: 2831feccdbce7c8f7c6090e3c52907fef3245b1bae69cb815aa1b9f81a8595ba6b811f030c2b8de924c720d65790f736e1d7b68fc055e04c0adc2923b7f4eaad
-Description: NC Manager - Web UI for managing WireGuard VPN on Keenetic routers
-
-Package: ncmanager
-Architecture: amd64
 Version: 1.21.3
 Priority: optional
 Section: net
@@ -75,6 +60,21 @@ MD5sum: bcd2919fb7ac75913d6f147e1cb2a2df
 SHA1: 806d60d469d7982963caa4eb66caab8bb171d730
 SHA256: a2c01c31f3b8705fabd9f2621d8bae07e7ae910143636e72e8b02f4d98e60a1f
 SHA512: 7d393c8220014b378c4617b085acc19f8b45f9daad0162b7f73b9c4590bc3df4c62eab05ac2b1874cd7960ac73eab608019edd4a13fbbf8bd778649c9de4c004
+Description: NC Manager - Web UI for managing WireGuard VPN on Keenetic routers
+
+Package: ncmanager
+Architecture: amd64
+Version: 1.21.6
+Priority: optional
+Section: net
+Maintainer: Unknown <unknown@example.com>
+Depends: wireguard, wireguard-tools, iptables
+Filename: pool/main/ncmanager_1.21.6_amd64.deb
+Size: 3267914
+MD5sum: 35962473b6bf4f9803a2532c15ef5602
+SHA1: e6f4532c97c9b1bb504ddd6558c0f4a355804325
+SHA256: 3c276e0d2c59c35fa2bc15a07f1c6ce666e6ffd2cdce4066918ea57bb0c0507f
+SHA512: 73954f895e9ff6a95558907be5b6bae3821e213ec4580eae756abea5548c2fa42167437e5319fc9c23e83a014b0727be1cca72bb2bbc7594d5af19a9ffd276dc
 Description: NC Manager - Web UI for managing WireGuard VPN on Keenetic routers
 
 Package: rugate2
@@ -186,3 +186,4 @@ SHA512: f41918c5935c7d46e864a2c692cb11c915e04fb55861311f8abb29178b79df2862c8fe9d
 Description: Support Tools - AD users and RDP sessions web UI
  Web-интерфейс для просмотра пользователей Active Directory
  и терминальных (RDP) сеансов на серверах Windows.
+
