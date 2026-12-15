@@ -4,39 +4,39 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Tue, 15 Dec 2026 11:39:13 +0000
+Date: Tue, 15 Dec 2026 11:40:26 +0000
 Description: Universal APT repository for Augin projects
 Label: Augin APT Repository
 Origin: Augin
 Suite: stable
 MD5Sum:
- 75ecff5e83df58facdc6b30bd9c84bfc              212 Release
+ 8411eb1f49f85df425ec3d3bb1c0f915              212 Release
  870911ac328302c484462e5a0baee3c7             8413 main/binary-amd64/Packages
- 13388ed0b6324369f4cc815bb4b1a94e             3361 main/binary-amd64/Packages.gz
+ 4f0563a306a8641a365bab75bd835980             3361 main/binary-amd64/Packages.gz
  b96694fdb19b743a2553b21ea8884ebb             2972 main/binary-arm64/Packages
  1e7af44458cfecab3445c4ff1208e158             1396 main/binary-arm64/Packages.gz
 SHA1:
- f6cd6dbc45c00bc966e67b3907c03552de795f27              212 Release
+ 66394c5a0719cdb02f94d78e69600fd2f8397e18              212 Release
  bf6c51c8e98dd25085c74e03dd978e66b6f6e2a0             8413 main/binary-amd64/Packages
- 2d8101e63a43d777c6bc3f7f22a99e1f219ccac4             3361 main/binary-amd64/Packages.gz
+ 49669b0c80eff3e1099866fde66e3ba41c9ff395             3361 main/binary-amd64/Packages.gz
  96817c12a5874b5ac06207d780d310efaffed1c0             2972 main/binary-arm64/Packages
  12f63161f5d9d070ea07da05e70d04fecbfb5b4e             1396 main/binary-arm64/Packages.gz
 SHA256:
- b9225a665ee644418bf045f99225c27e4f7c852c52fb8d77899fab5ed790c5d0              212 Release
+ 8b423628127fe68239a455c6836a44d4b9376d51a7f2c6cf9cb6d7967fbc9090              212 Release
  f0543e908495fb63b55315adaaaf70d76470a944a4e6727768e341795be2e7dc             8413 main/binary-amd64/Packages
- 6e8fbd6e7e28dca2631d55cf8f68baa8ddeb9625f769f32653aabf8d24a77e68             3361 main/binary-amd64/Packages.gz
+ 460e8e773a6a5c06569b139d6cfd38fccf7b9188f9fbca0489b6bb30ef170dfa             3361 main/binary-amd64/Packages.gz
  37e0780edb8dbe29e34ade018968e4124343f2777cf800cf964f578271ebfcf6             2972 main/binary-arm64/Packages
  936e933b8ead146b25e418581a8181822d1813fa75cfef770801beb26faa443c             1396 main/binary-arm64/Packages.gz
 SHA512:
- d57896c613ac181ac70426038eaa8aea637694564fc8407576953b6d922dfca55ec12bebca65a39ccc68ca0ee5df0fa5f9ebfb92babff205b4637aa2d33d76d6              212 Release
+ 3d3cbcd3b21f3aeb97d58177392903836a8de3a60d3b7cb624fd09b0a586eef76cafab9a40349a48bf55ec6758d3c089a0f863feebb189c05c40ed1d2c4b2389              212 Release
  c462c9800bd33616e9d9d4d560a94a2f26a708f0a781b6144950d30c6b136900405bc7c6888a0393a72279e05503dba9af2144a5cc05e776b827453c4421a31f             8413 main/binary-amd64/Packages
- c556507192cd10a1414f4291538399d5d0f22a67887e14da42e9bd85009c8d0b1410f253bdc4a069d945c7f77482862b856d604f0741bcf97eea6d8befbfd56c             3361 main/binary-amd64/Packages.gz
+ c21d850fd2aed7b8a3dd33f22ec4aa0c33f8d0851ecf172c8b1ce2a18e28bb51d434e6761cd9d224b843bcccea5c23ecd43006e862f5e86c4284d0c84d349f54             3361 main/binary-amd64/Packages.gz
  3fce7088d70609fe590bae4ab46b697bbb0f7ea8c4c99b387aa927e9822c7d7baadc4564766d5788b98ca09218575d0e2649dc0bf177e77c02da94966d24778b             2972 main/binary-arm64/Packages
  30cd434d4325a7a3d594632b4f90b1097fee3d1d4bf77e8382ae448553bd05d57919cb1b2b754dbf8a8cc197db8a0b56e76eea8cd8c8877eff9faab6880b81e3             1396 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRFzff8ahWxUXlqRiXXMaJNSPCuFwUCayEm4QAKCRDXMaJNSPCu
-F+HcAP9DMN875zxoQERk/YeNKQVDOfppVi0GIvrh+s4Lb6/3awEAtsbQp+L/dkoR
-aaeZBr6xGaJUQiG+vQruoklnPbeSSAw=
-=EPKz
+iHUEARYKAB0WIQRFzff8ahWxUXlqRiXXMaJNSPCuFwUCayEnKgAKCRDXMaJNSPCu
+F2URAQDwDxewNciWhWtlhnldOevpMbfVgDQ3oubS3tm2u+67VAD/VnWfUTL27Eaj
+a3RmLXVSol4yticuRDUNGeghOVPyJwQ=
+=1zb+
 -----END PGP SIGNATURE-----
