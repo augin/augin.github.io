@@ -38,21 +38,6 @@ License: GPL-3.0-or-later
 
 Package: ncmanager
 Architecture: amd64
-Version: 1.21.7
-Priority: optional
-Section: net
-Maintainer: Unknown <unknown@example.com>
-Depends: wireguard, wireguard-tools, iptables
-Filename: pool/main/ncmanager_1.21.7_amd64.deb
-Size: 3268024
-MD5sum: 9b823d276813cc38a95620a526eea699
-SHA1: 61b9783409896eafc0ee14d0b9dc2146c6692e00
-SHA256: 70525d8d6d28d0cff77f8ccd9b33a2d3b5d67ad322c4d2d260192dfc82822325
-SHA512: dc365a05ae9f1c4237a6b275bd5d9a51aa777506780a512923adcb40cb6c5914a12303bd70791ef48c90fa53c728f76e74cf2328e17274b6fb7fe4021924b29f
-Description: NC Manager - Web UI for managing WireGuard VPN on Keenetic routers
-
-Package: ncmanager
-Architecture: amd64
 Version: 1.22.0
 Priority: optional
 Section: net
@@ -94,6 +79,21 @@ MD5sum: 71cb0d96858bc12333424a3663ba2566
 SHA1: f4497deee33a73037d849f70a85d5cbb203cea73
 SHA256: f2a70a5c875107f42f12b9ababa4f223cbdd1f9bfe844457f16d8ab3136fe946
 SHA512: b57f34642b37a50db08a1e7e89af2436b32121a3943a143f81b4314f392ebbc15807d4258f312c9b0027a26897333122dcd8557efa6c67bcecb6cbbb44fd13ef
+Description: NC Manager - Web UI for managing WireGuard VPN on Keenetic routers
+
+Package: ncmanager
+Architecture: amd64
+Version: 1.22.3
+Priority: optional
+Section: net
+Maintainer: Unknown <unknown@example.com>
+Depends: wireguard, wireguard-tools, iptables
+Filename: pool/main/ncmanager_1.22.3_amd64.deb
+Size: 3298692
+MD5sum: 8cf06ff45775bd1371ed460b8e4df38d
+SHA1: 9ceb67f7095d62dfb9402555fe5bc6d14d9cff69
+SHA256: 0333249679f6d8eade9c2b25c60d819d6d795cec2c498f764f2760425e78f806
+SHA512: aba969a4c2e97025563584563af4ced1ff6783a04e006c83f34fbb3fcfb00e07acd4ba7c431b23cb198592f8feaacc79cc0d335cd8aa6f7aa145062e51ac47da
 Description: NC Manager - Web UI for managing WireGuard VPN on Keenetic routers
 
 Package: rugate2
